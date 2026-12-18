@@ -1,0 +1,12 @@
+data_filter:
+  ros__parameters:
+    input_topic: input_topic
+    output_topic: uppercase_topic
+    service_introspection: contents
+
+    qos_overrides:
+      /uppercase_topic:
+        publisher:
+          depth: 1
+          reliability: reliable
+          durability: transient_local

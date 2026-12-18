@@ -1,0 +1,5 @@
+bool clear_last_message
+---
+bool success
+string message
+uint64 processed_before_reset

@@ -1,0 +1,13 @@
+float64[] data
+float64 delay_per_item
+---
+float64 sum
+float64 mean
+float64 min
+float64 max
+uint32 processed_count
+---
+uint32 current_index
+uint32 total
+float32 progress_percent
+float64 partial_sum
